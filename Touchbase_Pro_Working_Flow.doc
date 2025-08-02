@@ -1,0 +1,230 @@
+TouchBase Pro Working Flow Documentation
+==========================================
+
+Table of Contents
+-----------------
+1. Introduction
+2. Prerequisites
+3. Installation Steps
+4. TouchBase Pro Account Setup
+5. Gravity Forms Configuration
+6. Form Creation and Field Mapping
+7. Testing and Verification
+
+
+1. INTRODUCTION
+===============
+
+TouchBase Pro for Gravity Forms is a powerful integration that allows you to automatically add form submissions to your TouchBase Pro email marketing lists. This documentation provides a complete step-by-step guide from installation to verification.
+
+Website: http://touchbasepro.com/
+API Base URL: https://api.touchbasepro.io/
+
+
+2. PREREQUISITES
+================
+
+Before starting, ensure you have:
+- WordPress website with admin access
+- Gravity Forms plugin installed and activated
+- TouchBase Pro account (free or paid plan)
+- API key from TouchBase Pro
+
+3. INSTALLATION STEPS
+=====================
+
+Step 1: Install TouchBase Pro Plugin
+-----------------------------------
+1. Download the TouchBase Pro Gravity Forms plugin
+2. Go to WordPress Admin → Plugins → Add New → Upload Plugin
+3. Choose the plugin zip file and click "Install Now"
+4. Activate the plugin after installation
+
+Step 2: Verify Plugin Installation
+---------------------------------
+1. Go to WordPress Admin → Forms → TouchBase Pro
+2. You should see the TouchBase Pro settings page
+3. Check that the plugin appears in the Gravity Forms add-ons list
+
+4. TOUCHBASE PRO ACCOUNT SETUP
+==============================
+
+Step 1: Create TouchBase Pro Account
+------------------------------------
+1. Visit http://touchbasepro.com/
+2. Click "Sign up" or "Book a demo"
+3. Choose your plan (Enterprise, Business, or Publisher)
+4. Complete the registration process
+5. Verify your email address
+
+Step 2: Get Your API Key
+-------------------------
+1. Log in to your TouchBase Pro account
+2. Navigate to Settings → API Keys
+3. Generate a new API key
+4. Copy the API key (you'll need this for the plugin)
+
+Step 3: Create Email List
+-------------------------
+1. In TouchBase Pro dashboard, go to Lists
+2. Click "Create New List"
+3. Enter list name and description
+4. Save the list
+5. Note the List ID (you'll need this for mapping)
+
+Step 4: Add Custom Fields
+-------------------------
+1. Go to your newly created list
+2. Click on "Custom Fields" or "Fields"
+3. Add custom fields as needed:
+   - First Name (text)
+   - Last Name (text)
+   - Phone Number (text)
+   - Company (text)
+   - Any other fields you need
+4. Save each custom field
+5. Note the field codes (you'll need these for mapping)
+
+5. GRAVITY FORMS CONFIGURATION
+==============================
+
+Step 1: Configure TouchBase Pro Settings
+
+
+
+1. Go to WordPress Admin → Forms → TouchBase Pro
+2. Enter your TouchBase Pro API key
+3. Click "Save Settings"
+4. Test the connection using "Test Connection" button
+5. Verify the connection is successful
+
+Step 2: Clear Cache (if needed)
+-------------------------------
+1. In the TouchBase Pro settings page
+2. Click "Clear Cache" button
+3. This refreshes the API data from TouchBase Pro
+
+6. FORM CREATION AND FIELD MAPPING
+==================================
+
+Step 1: Create Gravity Form
+
+
+
+1. Go to WordPress Admin → Forms → New Form
+2. Create a new form with the following fields:
+   - Email (required)
+   - First Name (text)
+   - Last Name (text)
+   - Phone Number (phone)
+   - Company (text)
+   - Any other fields you want to collect
+3. Save the form
+
+Step 2: Configure TouchBase Pro Feed
+
+
+
+1. Go to your form → Settings → TouchBase Pro
+2. Click "Add New" to create a new feed
+3. Configure the feed settings:
+
+   Feed Name: Give your feed a descriptive name
+   TouchBase Pro List: Select your list from the dropdown
+   Condition: Choose when to process this feed
+   (e.g., "Process this feed if all of the following match")
+
+Step 3: Map Standard Fields
+---------------------------
+
+
+1. In the feed configuration, map standard fields:
+   - Email: Select your email field
+   - First Name: Select your first name field
+   - Last Name: Select your last name field
+   - Phone: Select your phone field (if applicable)
+
+Step 4: Map Custom Fields
+-------------------------
+1. Scroll down to "Custom Fields" section
+2. For each custom field you created in TouchBase Pro:
+   - TouchBase Pro Field: Select the custom field
+   - Gravity Forms Field: Select the corresponding form field
+3. Example mapping:
+   - TouchBase Pro: "Company" → Gravity Forms: "Company"
+   - TouchBase Pro: "Phone Number" → Gravity Forms: "Phone"
+   - TouchBase Pro: "Custom Field 1" → Gravity Forms: "Additional Info"
+4. Save the feed
+
+
+
+
+
+5. Add gravity form to any page.
+6. Fill Form and Submit.
+7.Check Your Touchbase Pro List subscriber list
+
+
+
+
+
+
+8. Check Custom Field Values In subscriber description
+
+
+
+
+6. TESTING AND VERIFICATION
+===========================
+
+Step 1: Test Form Submission
+---------------------------
+1. Go to your form's preview page
+2. Fill out the form with test data:
+   - Email: test@example.com
+   - First Name: Test
+   - Last Name: User
+   - Phone: +1234567890
+   - Company: Test Company
+3. Submit the form
+
+Step 2: Check Gravity Forms Entry
+--------------------------------
+1. Go to WordPress Admin → Forms → Entries
+2. Select your form
+3. Check that the entry was created successfully
+4. Verify all field data is captured correctly
+
+Step 3: Verify TouchBase Pro Integration
+---------------------------------------
+1. Log in to your TouchBase Pro account
+2. Go to your email list
+3. Check the "Subscribers" section
+4. Verify that the test subscriber was added:
+   - Name: Test User
+   - Email: test@example.com
+   - Custom fields should show the mapped data
+
+Step 4: Check API Logs (if needed)
+----------------------------------
+1. In WordPress Admin → Forms → TouchBase Pro
+2. Check the debug information section
+3. Look for any error messages
+4. Use the "Test Connection" button to verify API connectivity
+
+
+
+ GLOSSARY
+============
+
+API Key: Authentication token for accessing TouchBase Pro API
+Feed: Configuration that tells the plugin how to process form submissions
+Field Mapping: Connecting Gravity Forms fields to TouchBase Pro fields
+List: Email list in TouchBase Pro where subscribers are stored
+Subscriber: Person who submits the form and gets added to your list
+Custom Fields: Additional data fields beyond email and name
+Cache: Temporary storage of API data to improve performance
+Workflow: Automated email sequences in TouchBase Pro
+
+
+This documentation covers the complete TouchBase Pro working flow from installation to verification. Follow these steps carefully to ensure successful integration between your WordPress site and TouchBase Pro email marketing platform. 
